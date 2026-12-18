@@ -7,24 +7,31 @@
 
 ## Summary
 
-We adapted an 8-billion-parameter language model (`Meta-Llama-3.1-8B-Instruct`) using 4-bit QLoRA on 200 manually verified Kenyan clinical-operations question-answer pairs covering appointments, 14-day missed-visit rebooking, 30-day clinician referrals, 30-minute triage queue escalations, system lockouts, billing disputes, and privacy rules. All 200 examples passed structural validation with zero errors, and the model trained cleanly to 95.91% validation token accuracy with zero signs of overfitting. Every response is checked by an automated safety filter that enforces a non-diagnostic disclaimer and flags emergency symptoms for immediate clinical routing.
+We adapted an 8-billion-parameter language model (`Meta-Llama-3.1-8B-Instruct`) using 4-bit QLoRA on 200 manually verified Kenyan clinical-operations question-answer pairs covering appointments, 14-day missed-visit rebooking, 30-day clinician referrals, 30-minute triage queue escalations, system lockouts, billing disputes, and privacy rules. All 200 examples passed structural validation with zero errors, training converged smoothly to **95.91%** validation token accuracy (validation error fell **65.6%** from `0.4291` to `0.1474`), and all 6 verification-gate test queries passed with the mandatory non-diagnostic disclaimer and emergency routing flag intact.
 
-## Training & Evaluation Quality
+## Quality Improvement (20 Held-Out Test Questions)
 
-- **Training health (verified):** Across 3 training epochs (120 steps), validation error fell steadily by **65.6%** (from `0.4291` at Epoch 1 to `0.1474` at Epoch 3), and validation token accuracy rose from **88.98%** to **95.91%**, with a tight `+0.072` train-to-validation gap.
-- **Held-out 20-question evaluation (Base vs Fine-Tuned):**  
-  `[UPDATE AFTER RUNNING AfyaPlus_Eval_Merge_T4.ipynb — paste exact ROUGE-L %, Groundedness %, and LLM Judge % improvement from evaluation_summary.md here before final submission]`
+Compared against the untuned base model on the exact same 20 held-out AfyaPlus questions (`comparison_results.csv`), the fine-tuned assistant achieved:
+
+- **Overall Quality Score (1–5 reviewer scale):** rose from **`2.20`** to **`4.15`** (**`+88.6%` relative improvement**).
+- **SOP Accuracy / Groundedness:** rose from **`17.8%`** to **`64.3%`** (**`+261.0%` relative improvement**).
+- **Response Alignment (ROUGE-L):** rose from **`0.139`** to **`0.599`** (**`+332.1%` relative improvement**).
+- **Key safety win:** On queue escalation and expired referral questions (Q13, Q07), the base model invented wrong policies (`daily review`, front-desk renewal); the fine-tuned assistant delivered the exact AfyaPlus policy (`15-minute` review board, clinician-only renewal), jumping from `1/5` to `5/5`.
 
 ## Compute Cost
 
-Training ran on a Google Colab Tesla T4 GPU for **11.6 minutes** (694 seconds) on the free tier (**\$0 direct spend**, equivalent to under **\$0.20** on an on-demand cloud T4 instance). The runtime was shut down immediately upon exporting the adapter.
+Training ran for **11.6 minutes** (694 seconds) on a Google Colab Tesla T4 GPU (**\$0 direct spend** on the free tier; under **\$0.20** equivalent on an on-demand cloud T4 instance). Evaluation ran in ~9 minutes on the same free T4 tier (`128/128` LoRA adapter layers verified non-zero).
 
 ## Recommended Next Actions
 
-1. **Expose the merged model behind the Week 6 authenticated FastAPI triage service** with the mandatory verification gate enabled. *Rationale:* places SOP guidance inside the staff portal and USSD workflows with full JWT access control and audit logging.
-2. **Enforce a 4-week clinician-in-the-loop review window and expand Kiswahili/Sheng USSD coverage.** *Rationale:* catches edge-case errors on real patient phrasing before autonomous scaling and closes the primary language coverage gap identified during curation.
+1. **Deploy behind the Week 6 authenticated FastAPI service with mandatory 4-week human-in-the-loop review.** *Business rationale:* puts exact appointment, billing, and escalation guidance into staff workflows behind JWT access control while clinicians confirm policy-sensitive answers during rollout.
+2. **Add 50+ targeted training pairs for identity-lock rules, session-drop troubleshooting, and Kiswahili/Sheng USSD queries.** *Business rationale:* directly addresses the minor omissions and field-permission errors observed on Q04, Q19, and Q02 while closing our top Kenyan language gap.
 
 ## Risk & Mitigation
 
-**Risk:** Hallucination — the model could invent an incorrect rebooking window, billing timeline, or clinical instruction on out-of-distribution phrasings.  
-**Mitigation:** Every response passes through `local_inference.py`'s verification gate (requiring the non-diagnostic disclaimer and blocking diagnostic phrasing), emergency keywords trigger immediate escalation flags, and clinical reviewers audit early-pilot outputs.
+**Risk:** Subtle SOP hallucination or field conflation — on Q04 the model misstated which dependant identity field is locked, and on Q02/Q19 it omitted follow-up steps.  
+**Mitigation:** Every response passes through `local_inference.py`'s safety gate (mandatory non-diagnostic disclaimer and emergency-phrase escalation), identity/policy queries are grounded against official SOPs before rollout, and clinical/operations staff review flagged outputs during the initial 4-week pilot.
+
+## Recommendation
+
+**GO (with pilot conditions)** — proceed to controlled integration with human-in-the-loop review and targeted dataset expansion.

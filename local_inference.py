@@ -90,7 +90,10 @@ def generate(model, tok, prompt: str, max_new_tokens: int = 220) -> str:
     ]
     input_ids = tok.apply_chat_template(
         msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt"
-    ).to(model.device)
+    )
+    if hasattr(input_ids, "keys"):
+        input_ids = input_ids["input_ids"]
+    input_ids = input_ids.to(model.device)
     with torch.no_grad():
         out = model.generate(
             input_ids,

@@ -128,7 +128,10 @@ def run_local_generations(model_id_or_path: str, examples: list, quantize_4bit: 
         sys_msg, user_msg, _ = ex["messages"]
         prompt_ids = tok.apply_chat_template(
             [sys_msg, user_msg], tokenize=True, add_generation_prompt=True, return_tensors="pt"
-        ).to(model.device)
+        )
+        if hasattr(prompt_ids, "keys"):
+            prompt_ids = prompt_ids["input_ids"]
+        prompt_ids = prompt_ids.to(model.device)
         with torch.no_grad():
             out = model.generate(
                 prompt_ids, max_new_tokens=200, do_sample=False, pad_token_id=tok.eos_token_id
