@@ -1,13 +1,10 @@
-# AfyaPlus AI Capstone — Week 4
 ## Fine-Tuning a Clinical Triage Model (QLoRA)
 
-A self-contained capstone consolidating Week 4: dataset curation (100+ examples),
+This project contains: dataset curation (100+ examples),
 validation, QLoRA fine-tuning of LLaMA 3.1 8B on Nebius, overfitting monitoring,
 adapter merging, local inference with safety filter, base vs fine-tuned evaluation,
 and a stakeholder memo.
 
-This pipeline is exactly the one Olu ran this week; the domain is AfyaPlus clinical
-operations (non-diagnostic, Kenyan context).
 
 ### What's inside
 
