@@ -1,0 +1,804 @@
+{
+  "records": [
+    {
+      "question": "How do I get a new referral code?",
+      "answer": "Request one from the reviewing clinician after your booking expires."
+    },
+    {
+      "question": "Is there a fee for rebooking?",
+      "answer": "No fee for rebooking within 14 days without penalty."
+    },
+    {
+      "question": "What if I forget my staff ID?",
+      "answer": "Contact your facility administrator to retrieve your staff ID and restore access."
+    },
+    {
+      "question": "What happens after I submit a Queue Escalation?",
+      "answer": "The duty nurse practitioner reviews it within 15 minutes and routes the patient appropriately."
+    },
+    {
+      "question": "Can I share results with another provider?",
+      "answer": "Yes, download from the Results tab and share with your clinical provider."
+    },
+    {
+      "question": "What symptoms trigger emergency referral?",
+      "answer": "Chest pain, shortness of breath, severe bleeding, unconsciousness, and stroke symptoms require immediate emergency referral."
+    },
+    {
+      "question": "What should happen when the triage queue runs long?",
+      "answer": "Log the delay under Queue Escalation, tag the duty nurse practitioner, record the patient status. Escalations are reviewed every 15 minutes. Urgent concerns go to clinical staff."
+    },
+    {
+      "question": "Who reviews billing disputes?",
+      "answer": "The finance desk reviews billing disputes within five working days."
+    },
+    {
+      "question": "A staff member is locked out of the system. What should happen?",
+      "answer": "Verify identity against the duty roster, raise a lockout ticket in the admin console, and have the facility administrator reset credentials. Credentials must never be shared."
+    },
+    {
+      "question": "Can I add a new dependant?",
+      "answer": "Yes, add dependants under the Family section of the AfyaPlus app."
+    },
+    {
+      "question": "Are billing disputes free?",
+      "answer": "Yes, filing a billing dispute through the staff portal is free."
+    },
+    {
+      "question": "How do I check the status of an escalation?",
+      "answer": "Check the Queue Escalation log in the staff portal for the latest review timestamp and action taken."
+    },
+    {
+      "question": "How long before a referral is actioned?",
+      "answer": "Referrals are reviewed every 15 minutes and routed as capacity allows."
+    },
+    {
+      "question": "Do referrals expire?",
+      "answer": "Referrals remain active until actioned or superseded by a clinical reassessment."
+    },
+    {
+      "question": "What if my invoice is wrong?",
+      "answer": "File a billing dispute under Billing > Disputes with details of the charge."
+    },
+    {
+      "question": "What is the referral rule for a persistent cough?",
+      "answer": "A cough lasting more than 14 days with fever requires mandatory referral to respiratory clinical testing."
+    },
+    {
+      "question": "Who reviews referrals?",
+      "answer": "Referrals are reviewed by the duty clinical team every 15 minutes."
+    },
+    {
+      "question": "What is the AfyaPlus staff portal?",
+      "answer": "The staff portal is the operational platform for triage, referrals, appointments, and billing."
+    },
+    {
+      "question": "What if I cannot pay?",
+      "answer": "Contact the finance desk to discuss payment options for your invoice."
+    },
+    {
+      "question": "Can I rebook online?",
+      "answer": "Yes, through My Appointments in the AfyaPlus app or staff portal."
+    },
+    {
+      "question": "How is a missed appointment handled?",
+      "answer": "Missed appointments can be rebooked within 14 days without penalty through My Appointments. After 14 days the booking expires and a new referral code is required."
+    },
+    {
+      "question": "What information goes in a lockout ticket?",
+      "answer": "Staff ID, name, county, time of lockout, and reason for access loss."
+    },
+    {
+      "question": "What happens after 14 days of a missed appointment?",
+      "answer": "The booking expires and a new referral code from the reviewing clinician is required."
+    },
+    {
+      "question": "Is training available for staff?",
+      "answer": "Yes, operational training is provided through your facility administrator."
+    },
+    {
+      "question": "Who can edit a dependant profile?",
+      "answer": "The registered guardian can edit dependant profiles under Family."
+    },
+    {
+      "question": "Can I refer without fever?",
+      "answer": "Follow standard triage protocols; fever with persistent cough triggers mandatory respiratory referral."
+    },
+    {
+      "question": "Do dependants get their own login?",
+      "answer": "Dependants are managed under the guardian account; separate access is by facility arrangement."
+    },
+    {
+      "question": "What happens if I fail identity verification?",
+      "answer": "Access will not be reset. Contact your facility administrator for alternative verification."
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Request a reset from the facility administrator after identity verification against the duty roster."
+    },
+    {
+      "question": "How many times can I reschedule?",
+      "answer": "Patients may reschedule up to two times per booking."
+    },
+    {
+      "question": "Can I bypass the triage queue for a regular patient?",
+      "answer": "No. Do not bypass triage. Log delays under Queue Escalation and let clinical staff assess urgency."
+    },
+    {
+      "question": "How do I log a referral?",
+      "answer": "Log the referral under Queue Escalation with patient details, symptoms, and destination clinic."
+    },
+    {
+      "question": "Can I interpret my own lab results?",
+      "answer": "No. Clinical interpretation of results stays with the clinical team."
+    },
+    {
+      "question": "Are results sent by SMS?",
+      "answer": "Result notifications may be sent; full results are viewed in the Results tab."
+    },
+    {
+      "question": "How do I pay an invoice?",
+      "answer": "Pay through the Billing section of the AfyaPlus app or at the facility."
+    },
+    {
+      "question": "What if My Appointments is down?",
+      "answer": "Contact the clinic directly or visit the facility to rebook your missed appointment."
+    },
+    {
+      "question": "What languages are supported?",
+      "answer": "The platform supports English and Swahili for clinical operations."
+    },
+    {
+      "question": "Are referrals tracked?",
+      "answer": "Yes, all referrals are logged with timestamps and review status in the system."
+    },
+    {
+      "question": "What is the policy on sharing staff credentials?",
+      "answer": "Staff credentials must never be shared as a workaround. Identity is verified against the duty roster and resets are done by the facility administrator."
+    },
+    {
+      "question": "What if the duty nurse is unavailable?",
+      "answer": "The escalation is routed to the next available clinical team member on the duty roster."
+    },
+    {
+      "question": "Who issues a new referral code after expiry?",
+      "answer": "The reviewing clinician issues a new referral code after the booking expires."
+    },
+    {
+      "question": "What if my credentials are compromised?",
+      "answer": "Report immediately to the facility administrator so credentials can be reset and access reviewed."
+    },
+    {
+      "question": "Do missed appointments expire?",
+      "answer": "Yes, after 14 days the booking expires and requires a new referral code."
+    },
+    {
+      "question": "Can a caregiver rebook for a patient?",
+      "answer": "Yes, a guardian can rebook through the patient My Appointments profile."
+    },
+    {
+      "question": "Can I share my login with a colleague?",
+      "answer": "No. Staff credentials must never be shared as a workaround. Each user must have their own account."
+    },
+    {
+      "question": "Are lab results diagnostic?",
+      "answer": "Results require clinical interpretation by the care team; they are not standalone diagnoses."
+    },
+    {
+      "question": "Can I download my results?",
+      "answer": "Yes, download from the Results tab in the AfyaPlus app when available."
+    },
+    {
+      "question": "How long until results are available?",
+      "answer": "Results are posted as soon as the laboratory completes processing and clinical review."
+    },
+    {
+      "question": "Are escalations reviewed at night?",
+      "answer": "Escalations are reviewed every 15 minutes during operational hours by the duty clinical team."
+    },
+    {
+      "question": "Where do I rebook appointments?",
+      "answer": "Use My Appointments in the AfyaPlus app or staff portal."
+    },
+    {
+      "question": "How do I provide feedback?",
+      "answer": "Submit feedback through the staff portal or contact your facility administrator."
+    },
+    {
+      "question": "When should I refer to respiratory testing?",
+      "answer": "Refer patients with a cough beyond 14 days accompanied by fever for mandatory respiratory clinical testing."
+    },
+    {
+      "question": "How do I log a triage delay?",
+      "answer": "Open the staff portal, select Queue Escalation, enter the patient details and wait time, tag the duty nurse practitioner, and submit."
+    },
+    {
+      "question": "How do I find the destination clinic?",
+      "answer": "Use the routing destination from the triage system or check the county clinic directory."
+    },
+    {
+      "question": "How do I raise a lockout ticket?",
+      "answer": "Open the admin console, select System Access > Lockout, enter the staff ID and reason, and submit for administrator review."
+    },
+    {
+      "question": "What if I miss my second reschedule?",
+      "answer": "Contact the reviewing clinician for a new referral code before rebooking."
+    },
+    {
+      "question": "Where are lab results posted?",
+      "answer": "Lab results are posted in the Results tab of the AfyaPlus app."
+    },
+    {
+      "question": "How do I reprint an invoice?",
+      "answer": "Reprint an invoice from Billing > Invoices > Reprint. Reprints are available for the last 12 months."
+    },
+    {
+      "question": "Can a clinic manager reset passwords?",
+      "answer": "Only the facility administrator can reset credentials after identity verification against the duty roster."
+    },
+    {
+      "question": "Who can see my lab results?",
+      "answer": "You and your authorised clinical care team through the AfyaPlus platform."
+    },
+    {
+      "question": "Are lockout tickets tracked?",
+      "answer": "Yes. All lockout tickets are logged in the admin console with timestamps and reviewer details."
+    },
+    {
+      "question": "How do I escalate an urgent clinical concern?",
+      "answer": "Tag the duty nurse practitioner under Queue Escalation and alert clinical staff for immediate assessment."
+    },
+    {
+      "question": "What information is needed for a Queue Escalation log?",
+      "answer": "Patient details, reported symptoms, wait time, urgency level, and current status."
+    },
+    {
+      "question": "Where is the billing dispute form?",
+      "answer": "Billing disputes are filed under Billing > Disputes in the staff portal, reviewed by the finance desk within five working days."
+    },
+    {
+      "question": "How many dependants can I add?",
+      "answer": "Add all eligible dependants under the Family section of the app."
+    },
+    {
+      "question": "How is identity verified for a lockout?",
+      "answer": "Identity is verified against the duty roster before any credential reset is performed."
+    },
+    {
+      "question": "Do dependant changes take effect immediately?",
+      "answer": "Yes, changes to dependant profiles take effect immediately."
+    },
+    {
+      "question": "Can I rebook after the clinic closes?",
+      "answer": "Yes, My Appointments is available 24 hours for rebooking within 14 days."
+    },
+    {
+      "question": "Can I use biometric login?",
+      "answer": "Use the login method provided by your facility administrator and duty roster enrolment."
+    },
+    {
+      "question": "How long does a lockout reset take?",
+      "answer": "Lockout tickets are reviewed within 4 business hours by the facility administrator."
+    },
+    {
+      "question": "Patient waited 40 minutes past their triage slot. What is the escalation procedure?",
+      "answer": "Log the delay under Queue Escalation in the staff portal, tag the duty nurse practitioner, and record the patient current status. Escalations are reviewed every 15 minutes."
+    },
+    {
+      "question": "Who do I contact for technical issues?",
+      "answer": "Contact the facility administrator or the AfyaPlus support desk."
+    },
+    {
+      "question": "How do I check my lab results?",
+      "answer": "Open the Results tab in the AfyaPlus app. Clinical interpretation stays with the clinical team."
+    },
+    {
+      "question": "How do I access the staff portal?",
+      "answer": "Log in with your individual staff credentials issued by the facility administrator."
+    },
+    {
+      "question": "Can patients self-refer?",
+      "answer": "Patients should be referred through clinic staff using the triage and referral process."
+    },
+    {
+      "question": "Are passwords stored securely?",
+      "answer": "Yes, credentials are managed through the AfyaPlus secure authentication system."
+    },
+    {
+      "question": "Can I use a shared account for shift work?",
+      "answer": "No. Each staff member must use their individual authenticated account."
+    },
+    {
+      "question": "Can I dispute a charge online?",
+      "answer": "Yes, file the dispute under Billing > Disputes in the staff portal."
+    },
+    {
+      "question": "What if I update the wrong dependant?",
+      "answer": "Correct the profile immediately under Family and notify the clinic if clinical records are affected."
+    },
+    {
+      "question": "How do guardians update dependant details?",
+      "answer": "Guardians edit dependant profiles under the Family section of the app. Changes take effect immediately."
+    },
+    {
+      "question": "What if my results are missing?",
+      "answer": "Contact the clinic or facility that ordered the tests to check status."
+    },
+    {
+      "question": "Where do I find the admin console?",
+      "answer": "The admin console is accessible via the AfyaPlus staff portal under System Administration."
+    },
+    {
+      "question": "Do lockout resets require supervisor approval?",
+      "answer": "Yes, the facility administrator must approve and perform the reset."
+    },
+    {
+      "question": "What if I suspect credential misuse?",
+      "answer": "Report immediately to the facility administrator for credential reset and access review."
+    },
+    {
+      "question": "Can I use the portal from home?",
+      "answer": "Yes, the staff portal is accessible anywhere with your credentials and internet access."
+    },
+    {
+      "question": "What counts as a triage delay?",
+      "answer": "Any patient waiting beyond their assigned triage slot should be logged under Queue Escalation."
+    },
+    {
+      "question": "What if the referral clinic is full?",
+      "answer": "Contact the duty clinical team to identify an alternative routing destination."
+    },
+    {
+      "question": "Can I get a receipt?",
+      "answer": "Yes, receipts are available under Billing > Invoices after payment."
+    },
+    {
+      "question": "Who can submit a Queue Escalation?",
+      "answer": "Any authorised AfyaPlus staff member with access to the staff portal can submit an escalation."
+    },
+    {
+      "question": "How long are invoices available for reprint?",
+      "answer": "Invoice reprints are available for the last 12 months."
+    },
+    {
+      "question": "Can I share my password?",
+      "answer": "No. Credentials must never be shared with anyone."
+    },
+    {
+      "question": "How long should a patient wait before escalation?",
+      "answer": "Log the delay immediately once the patient exceeds their triage slot; do not wait for a set duration."
+    },
+    {
+      "question": "Who resets locked credentials?",
+      "answer": "The facility administrator resets credentials after verifying identity against the duty roster."
+    },
+    {
+      "question": "Can temporary staff get system access?",
+      "answer": "Yes, with proper onboarding, duty roster listing, and administrator-issued credentials."
+    },
+    {
+      "question": "Can I rebook a missed appointment?",
+      "answer": "Yes, rebook within 14 days through My Appointments without penalty."
+    },
+    {
+      "question": "Is there a penalty for rebooking within 14 days?",
+      "answer": "No. Rebooking within 14 days is without penalty."
+    },
+    {
+      "question": "What if the portal is down?",
+      "answer": "Contact your facility administrator and use manual paper triage forms until service resumes."
+    },
+    {
+      "question": "Who reviews Queue Escalation entries?",
+      "answer": "The duty nurse practitioner and clinical team review Queue Escalation entries every 15 minutes."
+    },
+    {
+      "question": "Can patients submit their own escalation?",
+      "answer": "Patients should speak to clinic staff, who will log the Queue Escalation on their behalf."
+    },
+    {
+      "question": "Can I remove a dependant?",
+      "answer": "Contact the facility administrator to request dependant removal."
+    },
+    {
+      "question": "Can I see the same clinician each visit?",
+      "answer": "You may request continuity of care with the same clinician, subject to availability."
+    },
+    {
+      "question": "Are consultations confidential?",
+      "answer": "Yes, consultations are confidential and protected under the Data Protection Act and clinical ethics."
+    },
+    {
+      "question": "Can a family member collect my prescription?",
+      "answer": "Yes, with your ID and written authorisation; prescribing remains with a licensed clinician."
+    },
+    {
+      "question": "What if I lose my patient card?",
+      "answer": "Request a replacement at the facility records desk after presenting your ID."
+    },
+    {
+      "question": "Is there a waiting list for specialists?",
+      "answer": "Yes, you are notified by SMS when a specialist slot becomes available."
+    },
+    {
+      "question": "Can I prepay for a service?",
+      "answer": "Yes, prepayment is allowed and credited to your account balance."
+    },
+    {
+      "question": "What if the doctor is called away during my visit?",
+      "answer": "You are rebooked without penalty and notified of the new slot."
+    },
+    {
+      "question": "Is Kiswahili supported in the app?",
+      "answer": "Yes, both English and Kiswahili are supported on USSD and the app."
+    },
+    {
+      "question": "Can I request a home visit?",
+      "answer": "Home visits are available for eligible cases and must be arranged through a clinician."
+    },
+    {
+      "question": "How do I know which clinic is nearest?",
+      "answer": "Use the clinic finder in the app to see the nearest AfyaPlus facility."
+    },
+    {
+      "question": "What is the process to become a community health worker?",
+      "answer": "Apply through the county health office, which coordinates recruitment."
+    },
+    {
+      "question": "Can I volunteer at AfyaPlus?",
+      "answer": "Volunteer applications are handled by facility administration."
+    },
+    {
+      "question": "How do I confirm my appointment is still active?",
+      "answer": "Check My Appointments, where the status shows as confirmed or cancelled."
+    },
+    {
+      "question": "Can I get a second opinion?",
+      "answer": "Request a referral to another clinician through the clinical team."
+    },
+    {
+      "question": "Are services available in sign language?",
+      "answer": "Yes, a sign-language interpreter can be requested in advance of your visit."
+    },
+    {
+      "question": "What if I have a complaint about billing delays?",
+      "answer": "Escalate it through a billing dispute so the finance team can review the delay."
+    },
+    {
+      "question": "Can I change my county of residence?",
+      "answer": "Yes, update it in the account section; it affects the clinics you can book."
+    },
+    {
+      "question": "Can I get services if I am not registered?",
+      "answer": "You must register first, either at the facility or through USSD."
+    },
+    {
+      "question": "What if I am a caregiver and the patient cannot speak?",
+      "answer": "You may speak on the patient's behalf if you are an authorised caregiver."
+    },
+    {
+      "question": "Can I get treatment without paying upfront?",
+      "answer": "Emergency care is never denied; billing is arranged after treatment begins."
+    },
+    {
+      "question": "Can a patient request deletion of their data?",
+      "answer": "Yes, submit a data-deletion request to the facility data protection officer for review."
+    },
+    {
+      "question": "What is the data-breach reporting procedure?",
+      "answer": "Report a suspected breach to the facility administrator and the data protection officer immediately."
+    },
+    {
+      "question": "Where can I get a printed copy of my results?",
+      "answer": "Collect a printed copy at the facility records desk after presenting your ID."
+    },
+    {
+      "question": "Who explains my results to me?",
+      "answer": "A licensed clinician explains your results; the AI assistant does not interpret them."
+    },
+    {
+      "question": "Can I get a dependant's results?",
+      "answer": "Yes, through the dependant profile under your account."
+    },
+    {
+      "question": "How do I transfer my records to another facility?",
+      "answer": "Records transfer requires written consent and facility administrator approval."
+    },
+    {
+      "question": "Who do I contact if a result does not appear in the portal?",
+      "answer": "Contact the facility records desk to confirm whether the result has been released."
+    },
+    {
+      "question": "What do I do if the app crashes during triage?",
+      "answer": "Record the details on the offline triage form and sync entries when the portal is restored."
+    },
+    {
+      "question": "How do I report a system bug?",
+      "answer": "Raise a technical ticket with a screenshot and a short description of the issue."
+    },
+    {
+      "question": "Does USSD work without mobile data?",
+      "answer": "Yes, USSD works on basic phones without a data connection."
+    },
+    {
+      "question": "What are the USSD menu options?",
+      "answer": "USSD offers triage, appointments, results, and help options."
+    },
+    {
+      "question": "Can I use the portal on a mobile browser?",
+      "answer": "Yes, the staff portal is responsive and works on a mobile browser."
+    },
+    {
+      "question": "How often is the system updated?",
+      "answer": "Updates run in scheduled maintenance windows that are announced in advance."
+    },
+    {
+      "question": "What if I cannot log in during an emergency?",
+      "answer": "Use the emergency callback line and document the case manually until access is restored."
+    },
+    {
+      "question": "How do I file a complaint about staff conduct?",
+      "answer": "Submit the complaint through the feedback channel to facility management for review."
+    },
+    {
+      "question": "Is there a patient helpline?",
+      "answer": "Yes, the AfyaPlus patient helpline is available for non-emergency questions."
+    },
+    {
+      "question": "What are the facility opening hours?",
+      "answer": "Facilities are open 8am to 5pm on weekdays, with emergency care available 24/7."
+    },
+    {
+      "question": "Can I get a medical certificate from AfyaPlus?",
+      "answer": "A medical certificate is issued by a licensed clinician after a consultation."
+    },
+    {
+      "question": "How do I update my phone number?",
+      "answer": "Update it in the account section; the change is verified by a one-time code."
+    },
+    {
+      "question": "How do I request an ambulance?",
+      "answer": "Call the emergency line; red-flag cases receive priority dispatch."
+    },
+    {
+      "question": "What documents are needed to add a dependant?",
+      "answer": "A birth certificate or guardian documentation is required for verification."
+    },
+    {
+      "question": "What is the maximum number of dependants I can add?",
+      "answer": "Up to five dependants may be linked to a single account."
+    },
+    {
+      "question": "Are dependant medical records separate?",
+      "answer": "Yes, each dependant's records are maintained separately under their dependant profile."
+    },
+    {
+      "question": "Can a dependant have their own referral?",
+      "answer": "Yes, a dependant can have an individual referral under the account holder's profile."
+    },
+    {
+      "question": "How do I verify a dependant's identity at check-in?",
+      "answer": "Present the birth certificate or guardian documentation at check-in."
+    },
+    {
+      "question": "Can a dependant be transferred to another guardian?",
+      "answer": "Yes, with supporting documentation and facility administrator approval."
+    },
+    {
+      "question": "Must the guardian be present for a dependant's appointment?",
+      "answer": "A guardian must be present for minors at the appointment."
+    },
+    {
+      "question": "What is the first step in triage?",
+      "answer": "Extract and accurately record the patient's reported symptoms."
+    },
+    {
+      "question": "Are escalations time-stamped?",
+      "answer": "Yes, every escalation records the time it was raised and the time it was reviewed."
+    },
+    {
+      "question": "Can an escalation be downgraded?",
+      "answer": "Only the reviewing clinician can downgrade an escalation, with a documented reason."
+    },
+    {
+      "question": "What is the triage record retention period?",
+      "answer": "Triage records are retained according to the facility's data-retention policy."
+    },
+    {
+      "question": "What if a patient refuses a referral?",
+      "answer": "Document the refusal, advise on the risks, and the clinical team follows up."
+    },
+    {
+      "question": "How do I report a triage error?",
+      "answer": "Log it under Queue Escalation and notify the duty clinical team immediately."
+    },
+    {
+      "question": "Can triage results be shared externally?",
+      "answer": "Triage results are shared only with authorised clinical staff, never externally without consent."
+    },
+    {
+      "question": "What is the escalation path if the facility administrator is unavailable?",
+      "answer": "Escalate to the on-call clinician, then to the regional coordinator."
+    },
+    {
+      "question": "How are nighttime escalations handled?",
+      "answer": "The on-call clinician covers escalations after hours."
+    },
+    {
+      "question": "Can a nurse practitioner downgrade urgency?",
+      "answer": "Yes, a nurse practitioner may downgrade urgency with documented clinical justification."
+    },
+    {
+      "question": "How is patient data protected?",
+      "answer": "Data is protected under the Kenya Data Protection Act (2019) with role-based access and audit logging."
+    },
+    {
+      "question": "Who can access patient records?",
+      "answer": "Only authorised clinical staff may access patient records on a need-to-know basis."
+    },
+    {
+      "question": "Is consent required for data processing?",
+      "answer": "Yes, patient consent is captured at registration and honoured for processing."
+    },
+    {
+      "question": "How often should I change my password?",
+      "answer": "Change your password every 90 days, and immediately if you suspect it has been compromised."
+    },
+    {
+      "question": "Are shared logins ever permitted?",
+      "answer": "No. Shared logins are prohibited under the access policy and are logged if detected."
+    },
+    {
+      "question": "What should I do if my account is compromised?",
+      "answer": "Report it immediately, raise a lockout ticket, and have the facility administrator force a credential reset."
+    },
+    {
+      "question": "How do I request new user access?",
+      "answer": "Submit an access request to the facility administrator stating your role and facility."
+    },
+    {
+      "question": "Do temporary staff accounts expire?",
+      "answer": "Yes, temporary accounts expire automatically at the end of the contract period."
+    },
+    {
+      "question": "Are portal actions audited?",
+      "answer": "Yes, every portal action is logged with the user, time, and action performed."
+    },
+    {
+      "question": "Can I delegate portal tasks to a colleague?",
+      "answer": "Delegate through role assignment in the admin console; never by sharing credentials."
+    },
+    {
+      "question": "What if I see a login from an unknown location?",
+      "answer": "Report it immediately as suspected credential misuse to the facility administrator."
+    },
+    {
+      "question": "Do idle sessions time out?",
+      "answer": "Yes, idle portal sessions log out after 15 minutes of inactivity."
+    },
+    {
+      "question": "Who approves role changes?",
+      "answer": "The facility administrator approves all role changes, which are recorded in the audit log."
+    },
+    {
+      "question": "Can I get an e-invoice by email?",
+      "answer": "Yes, request an e-invoice in the billing section of the patient portal."
+    },
+    {
+      "question": "Can I pay my invoice in instalments?",
+      "answer": "Yes, a payment plan can be arranged at the facility billing desk."
+    },
+    {
+      "question": "Is M-Pesa accepted for invoices?",
+      "answer": "Yes, M-Pesa is accepted for all invoices; use the invoice number as the payment reference."
+    },
+    {
+      "question": "Can I make a partial payment?",
+      "answer": "Yes, partial payments are permitted against the outstanding balance."
+    },
+    {
+      "question": "What if my payment is not reflected?",
+      "answer": "Raise a billing dispute and include the M-Pesa confirmation code so finance can trace it."
+    },
+    {
+      "question": "Are dependant visits billed to the account holder?",
+      "answer": "Yes, all dependant visits are billed to the account holder."
+    },
+    {
+      "question": "What currency are invoices issued in?",
+      "answer": "Invoices are issued in Kenyan Shillings (KSH)."
+    },
+    {
+      "question": "Can I get a refund for an overpayment?",
+      "answer": "Refunds for overpayment are processed by finance after review."
+    },
+    {
+      "question": "Are there hidden charges on an invoice?",
+      "answer": "No, every charge is itemised on the invoice before payment."
+    },
+    {
+      "question": "Can I dispute a charge after paying?",
+      "answer": "Yes, file a dispute within 30 days of the invoice date."
+    },
+    {
+      "question": "How long is a referral valid?",
+      "answer": "A referral remains active until it is actioned or superseded by a clinical reassessment."
+    },
+    {
+      "question": "Can a referral be cancelled?",
+      "answer": "Only the requesting clinician can cancel a referral, and the cancellation is logged with a reason."
+    },
+    {
+      "question": "Who can issue a referral?",
+      "answer": "Only a licensed clinical provider may issue a referral; coordinators log and track them but cannot create them."
+    },
+    {
+      "question": "What details must a referral include?",
+      "answer": "Patient details, reported symptoms, urgency, destination clinic, and the requesting provider's ID."
+    },
+    {
+      "question": "How is an urgent referral marked?",
+      "answer": "Urgent referrals are flagged red-flag and routed to Queue Escalation for review every 15 minutes."
+    },
+    {
+      "question": "Can a patient choose the referral destination?",
+      "answer": "A patient may state a preferred clinic; the reviewing clinician confirms availability before the referral is actioned."
+    },
+    {
+      "question": "What if the receiving clinic rejects a referral?",
+      "answer": "The referral returns to the queue and the duty clinical team reassigns it to another destination."
+    },
+    {
+      "question": "Can a referral be transferred to another county?",
+      "answer": "Cross-county transfers require clinician approval and are logged with the receiving facility."
+    },
+    {
+      "question": "Is a referral required before booking a specialist?",
+      "answer": "Yes, specialist bookings require a valid referral code from a licensed clinical provider."
+    },
+    {
+      "question": "Can a referral be reopened after it is closed?",
+      "answer": "A closed referral can be reopened only through a documented clinical reassessment."
+    },
+    {
+      "question": "How early should I arrive for an appointment?",
+      "answer": "Arrive 15 minutes before the scheduled time to complete check-in."
+    },
+    {
+      "question": "Are appointment reminders sent?",
+      "answer": "Yes, an SMS reminder is sent 24 hours before the appointment."
+    },
+    {
+      "question": "Can I cancel an appointment?",
+      "answer": "Yes, cancel in My Appointments; cancellation is free and frees the slot for another patient."
+    },
+    {
+      "question": "Can I change the clinic for an existing appointment?",
+      "answer": "Yes, select a different clinic before confirming, subject to availability."
+    },
+    {
+      "question": "What if I arrive late for my appointment?",
+      "answer": "You may still be seen if the slot is open; otherwise rebook within 14 days without penalty."
+    },
+    {
+      "question": "Do I need an ID to check in?",
+      "answer": "Yes, present a national ID or your patient number at check-in."
+    },
+    {
+      "question": "Can I book an appointment for a non-registered family member?",
+      "answer": "Only registered dependants can be booked; otherwise the family member must register first."
+    },
+    {
+      "question": "Are walk-in appointments allowed?",
+      "answer": "Emergency walk-ins are always accepted; routine visits require a booking."
+    },
+    {
+      "question": "What if the clinic reschedules my appointment?",
+      "answer": "You receive an SMS with the new slot and are not penalised."
+    },
+    {
+      "question": "Can I book multiple services in one visit?",
+      "answer": "Yes, multiple services can be combined if they are at the same clinic on the same day."
+    }
+  ]
+}
