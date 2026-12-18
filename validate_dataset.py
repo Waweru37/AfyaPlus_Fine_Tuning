@@ -6,7 +6,7 @@ from data_prep import validate_dataset
 DATA_DIR = "data"
 
 
-def load_split(name):
+def load_split(name: str) -> list:
     path = os.path.join(DATA_DIR, f"{name}.jsonl")
     if not os.path.exists(path):
         return []
@@ -15,14 +15,27 @@ def load_split(name):
 
 
 if __name__ == "__main__":
-    total = 0
+    all_examples = []
     for split in ("train", "val", "test"):
         examples = load_split(split)
-        total += len(examples)
+        all_examples.extend(examples)
         report = validate_dataset(examples)
-        print(f"{split:>5}: {report['valid_examples']}/{report['total_examples']} valid, "
-              f"{report['error_count']} errors, {report['warning_count']} warnings")
-    if total == 0:
-        print("No data found. Run `python data_prep.py` first.")
-    else:
-        print(f"\nTotal examples: {total}")
+        print(
+            f"{split:>5}: {report['valid_examples']}/{report['total_examples']} valid, "
+            f"{report['error_count']} errors, {report['warning_count']} warnings, "
+            f"tokens={report['min_tokens']}-{report['max_tokens']} (avg {report['avg_tokens']})"
+        )
+
+    if not all_examples:
+        raise SystemExit("No data found. Run `python data_prep.py` first.")
+
+    combined = validate_dataset(all_examples)
+    print("\n=== COMBINED VALIDATION SUMMARY ===")
+    print(f"Total examples : {combined['total_examples']}")
+    print(f"Valid examples : {combined['valid_examples']}")
+    print(f"Errors         : {combined['error_count']}")
+    print(f"Warnings       : {combined['warning_count']}")
+    print(
+        f"Token range    : {combined['min_tokens']}-{combined['max_tokens']} "
+        f"(avg {combined['avg_tokens']}, ceiling 2048)"
+    )

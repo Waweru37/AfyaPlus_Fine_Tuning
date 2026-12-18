@@ -1,40 +1,16 @@
 # Dataset Curation Note — AfyaPlus Clinical Operations Assistant
 
-**Domain:** AfyaPlus clinical operations (non-diagnostic, Kenyan context)
-**Examples:** 200 curated instruction pairs → 160/20/20 train/val/test split
+**Domain:** AfyaPlus clinical operations (non-diagnostic, Kenyan context)  
+**Examples:** 200 curated instruction pairs (`data/operational_data.json`) → 160 train / 20 validation / 20 test (`80/10/10` split)
 
 ## Sourcing
 
-Every example was written from the AfyaPlus standard operating procedures used by
-community health workers and facility staff: the referral policy (the mandatory
-14-day persistent-cough referral and the 15-minute Queue Escalation review),
-appointment and rebooking rules, the system-lockout recovery procedure (identity
-verification against the duty roster, admin-initiated credential reset), the
-billing-dispute workflow, dependant management, and the Kenya Data Protection Act
-(2019) access rules. Questions were phrased as a real patient, caregiver, or staff
-member would ask them over USSD, the mobile app, or the web portal, and each
-answer was written to mirror the exact operational wording of the source SOP. No
-text was scraped from the web and none was generated without manual review; each
-pair was checked by hand against the source procedure before inclusion.
+Every example was curated from AfyaPlus Health standard operating procedures across Kenyan facility workflows (including Nairobi, Mombasa, Nakuru, and Machakos facility teams) and Kenya Data Protection Act (2019) operational guidelines. The dataset covers patient registration, national ID and health-record identity locks, appointment booking and 14-day missed-appointment rebooking, 30-day clinician-issued referral codes, 30-minute triage queue escalation and 15-minute escalation-board reviews, 20-minute idle staff-portal session timeouts, dispensary stock queries routed to county supply coordinators, billing coverage checks and three-working-day billing disputes, and guardian/dependant access rules. Prompts reflect realistic phrasing from front-desk clerks, duty nurses, community health workers, and patients. Each answer preserves the exact operational wording of the source procedure and was manually verified before inclusion rather than web-scraped.
 
-## Quality and safety criteria
+## Quality and Safety Criteria
 
-All 200 examples pass the validator with **zero errors and zero warnings**: each is
-a correctly ordered `system → user → assistant` message triple, has non-empty
-content, sits well inside the 2048-token ceiling, and shares no duplicate question.
-Answers stay strictly operational — no diagnoses, no prescriptions, no binding
-clinical judgements — and every high-risk question (red-flag symptoms, prescribing,
-diagnosis authority) is answered by deferring to a licensed clinical provider. The
-system prompt and inference-time verification gate additionally enforce a
-non-diagnostic disclaimer and route emergencies to clinical staff.
+All 200 records pass `validate_dataset.py` with **zero errors and zero warnings**: every entry follows the LLaMA instruction-tuning `system → user → assistant` message triple, contains non-empty fields, has zero duplicate questions, and sits well inside the 2048-token ceiling (257–324 tokens per example, mean 293.3). Safety is enforced at both the data layer and inference layer: answers never issue diagnoses, prescriptions, or refund promises, and clinical judgement, item substitution, or diagnostic queries are consistently deferred to an authorised AfyaPlus clinical provider. `local_inference.py` adds a mandatory non-diagnostic disclaimer and verification gate.
 
-## Coverage gaps
+## Coverage Gaps
 
-Coverage is intentionally broad across referral, appointments, credentials,
-billing, dependants, triage, privacy, and general service questions, but three gaps
-remain. First, the set does not yet cover scripted Kiswahili or code-switched
-(Sheng) phrasings, which real USSD users produce. Second, rare administrative edge
-cases — cross-county record transfers under dispute, or bulk clinic rescheduling
-during system outages — are thin. Third, there is no negative-example set of
-deliberately out-of-scope or adversarial prompts used to test refusal behaviour.
-Closing these gaps is the next curation priority before wider deployment.
+Three gaps remain for future expansion. First, the 200 examples are English-only and do not yet include Kiswahili or Sheng phrasings common on Kenyan USSD channels. Second, multi-turn cross-facility transfer disputes during prolonged network outages are represented only briefly. Third, adversarial jailbreak prompts attempting to extract patient records or force prescriptions are not yet included as dedicated negative examples in the training split.

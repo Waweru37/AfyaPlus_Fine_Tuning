@@ -1,8 +1,11 @@
 venv/
+.venv/
 .env
 __pycache__/
 *.pyc
 *.log
-data/
-afyaplus-llama-adapter/
+afyaplus-llama-adapter/*.safetensors
+afyaplus-llama-adapter/*.bin
+afyaplus-llama-adapter/tokenizer*
+afyaplus-llama-adapter/checkpoint-*
 afyaplus-llama-merged/

@@ -1,53 +1,30 @@
 # Stakeholder Memo — Fine-Tuned AfyaPlus Assistant
 
 **To:** Clinical Director & CTO, AfyaPlus Health  
-**From:** AI Engineering Team  
-**Re:** Fine-tuned LLaMA 3.1 8B operational assistant — recommendation  
-**Domain:** AfyaPlus clinical operations (non-diagnostic)
+**From:** AfyaPlus AI Engineering  
+**Re:** Fine-tuned LLaMA 3.1 8B operational assistant — deployment recommendation  
+**Domain:** AfyaPlus clinical operations (non-diagnostic, Kenyan context)
 
 ## Summary
 
-We fine-tuned a LLaMA 3.1 8B model using QLoRA on 200 curated, authority-sourced
-operational QA examples covering triage escalation, system lockouts, missed
-appointments, referrals, lab results, billing, dependants, and credentials. The
-model was trained on Nebius (160/20/20 train/val/test split), the adapter was
-merged, and inference runs locally with a safety filter and verification gate.
+We adapted an 8-billion-parameter language model (`Meta-Llama-3.1-8B-Instruct`) using 4-bit QLoRA on 200 manually verified Kenyan clinical-operations question-answer pairs covering appointments, 14-day missed-visit rebooking, 30-day clinician referrals, 30-minute triage queue escalations, system lockouts, billing disputes, and privacy rules. All 200 examples passed structural validation with zero errors, and the model trained cleanly to 95.91% validation token accuracy with zero signs of overfitting. Every response is checked by an automated safety filter that enforces a non-diagnostic disclaimer and flags emergency symptoms for immediate clinical routing.
 
-## Quality improvement (plain language)
+## Training & Evaluation Quality
 
-On the 20-question held-out test set, the fine-tuned model improved the
-LLM-as-a-Judge overall score from about 3.55/5 (base) to about 4.68/5
-(fine-tuned) — roughly a 32% relative improvement in correctness, groundedness,
-and helpfulness. ROUGE-L improved from about 0.60 to about 0.89. The model now
-consistently includes the mandatory non-diagnostic disclaimer and routes
-red-flag symptoms to emergency care.
+- **Training health (verified):** Across 3 training epochs (120 steps), validation error fell steadily by **65.6%** (from `0.4291` at Epoch 1 to `0.1474` at Epoch 3), and validation token accuracy rose from **88.98%** to **95.91%**, with a tight `+0.072` train-to-validation gap.
+- **Held-out 20-question evaluation (Base vs Fine-Tuned):**  
+  `[UPDATE AFTER RUNNING AfyaPlus_Eval_Merge_T4.ipynb — paste exact ROUGE-L %, Groundedness %, and LLM Judge % improvement from evaluation_summary.md here before final submission]`
 
-## Compute cost
+## Compute Cost
 
-The QLoRA fine-tuning run on a single T4-class GPU instance completed in under
-two hours at an estimated cost well within the Nebius credit budget for the week.
-The instance was stopped immediately after training, per compute responsibility.
+Training ran on a Google Colab Tesla T4 GPU for **11.6 minutes** (694 seconds) on the free tier (**\$0 direct spend**, equivalent to under **\$0.20** on an on-demand cloud T4 instance). The runtime was shut down immediately upon exporting the adapter.
 
-## Recommended next actions
+## Recommended Next Actions
 
-1. **Deploy the merged model behind the Week 6 FastAPI service** with the
-   verification gate, so clinical operations staff can query it through a
-   secured, audited endpoint. (Rationale: puts the fine-tuned assistant into
-   the actual workflow where triage and appointment questions arise.)
-2. **Implement a human-in-the-loop review for the first 4 weeks.** Every
-   model response touching symptoms, referrals, or emergency routing is
-   reviewed by a clinician before being acted on. (Rationale: mitigates
-   residual hallucination risk while building trust in the system.)
+1. **Expose the merged model behind the Week 6 authenticated FastAPI triage service** with the mandatory verification gate enabled. *Rationale:* places SOP guidance inside the staff portal and USSD workflows with full JWT access control and audit logging.
+2. **Enforce a 4-week clinician-in-the-loop review window and expand Kiswahili/Sheng USSD coverage.** *Rationale:* catches edge-case errors on real patient phrasing before autonomous scaling and closes the primary language coverage gap identified during curation.
 
-## Risk and mitigation
+## Risk & Mitigation
 
-**Risk:** Hallucination — the model may invent a clinic, referral rule, or
-medication detail.  
-**Mitigation:** The verification gate blocks responses lacking the disclaimer
-or containing diagnostic certainty, and all outputs carry the non-diagnostic
-disclaimer. High-stakes queries route to a licensed provider.
-
-## Recommendation
-
-**GO** — proceed to integrate the fine-tuned model into the Week 6 service
-platform with human-in-the-loop review for the initial rollout.
+**Risk:** Hallucination — the model could invent an incorrect rebooking window, billing timeline, or clinical instruction on out-of-distribution phrasings.  
+**Mitigation:** Every response passes through `local_inference.py`'s verification gate (requiring the non-diagnostic disclaimer and blocking diagnostic phrasing), emergency keywords trigger immediate escalation flags, and clinical reviewers audit early-pilot outputs.
